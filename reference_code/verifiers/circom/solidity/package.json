@@ -12,7 +12,7 @@
   "author": "",
   "dependencies": {
     "commander": "^11.1.0",
-    "ejs": "^3.1.9",
+    "ejs": "^3.1.10",
     "fs-extra": "^11.1.1",
     "yargs": "^17.7.2"
   },
@@ -22,7 +22,7 @@
     "hardhat": "^2.18.2",
     "jest": "^29.7.0",
     "pkg": "^5.8.1",
-    "web3": "^1.10.3"
+    "web3": "^4.16.0"
   },
   "directories": {
     "test": "tests"
